@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.venv/
+vendor/
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.xlsx
+!Пример импорта.xlsx
+*.xls
+*.csv
+*.zip
+*.exe
+data/
+windows/**/bin/
+windows/**/obj/
+windows/.vs/
+windows/publish/
+
+windows/dist/
+
+# Папки старой локальной версии, если они остались в рабочей копии.
+/python/
+/shared/

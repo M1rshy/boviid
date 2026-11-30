@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>BoviID</AssemblyName>
+    <Version>1.2.4</Version>
+    <ApplicationIcon>Assets\BoviID.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+    <ProjectReference Include="..\BoviID.Core\BoviID.Core.csproj" />
+    <Resource Include="..\shared\assets\lucide\*.png" Link="Icons\%(Filename)%(Extension)" />
+    <Resource Include="..\shared\assets\Inter-*.ttf" Link="Fonts\%(Filename)%(Extension)" />
+    <Resource Include="Assets\brand.png" />
+    <Content Include="..\shared\Пример импорта.xlsx" Link="Demo.xlsx" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
